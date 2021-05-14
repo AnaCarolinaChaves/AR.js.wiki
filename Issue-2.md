@@ -2,7 +2,7 @@
 
 ## Issue
 This issue was something we notice when testing the software and it is not on its GitHub issue page.
-This issue was happening only on Safari on iOS 13 and superior.  
+It was happening only on Safari on iOS 13 and superior.  
 The program behaviour that inspires this fix was, when using certain libraries, before asking to grant camera permissions, an alert was being emitted asking to touch the screen after the camera permission alert, to activate geolocation, without asking or even give the option, to grant that permission.
 
 
@@ -11,6 +11,7 @@ The program behaviour that inspires this fix was, when using certain libraries, 
 * As a user, I want to be asked to grant some type of permission.
 <p>
 IMAGENS
+<img src="uploads//image.png"  width="300" height="500">
 
 
 ## Source code files
@@ -33,7 +34,10 @@ UML DIAGRAM
 
 <p>
 IMAGENS DE ANTES E DEPOIS DO CODIGO
+
 COMO PATCH FILE
+
+
 
 ## Submit the fix
 A pull request was submitted on the project GitHub page and it can be found at https://github.com/AR-js-org/AR.js/pull/269.
