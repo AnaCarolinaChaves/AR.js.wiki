@@ -10,8 +10,18 @@ The program behaviour that inspires this fix was, when using certain libraries, 
 * As a user, I want to use the system with the minimum number of alerts in order to have a good experience.
 * As a user, I want to be asked to grant some type of permission.
 <p>
-IMAGENS
-<img src="uploads//image.png"  width="300" height="500">
+
+### Behavior Before Fix
+
+![Alert before camera permission](https://github.com/AnaCarolinaChaves/AR.js/blob/master/images/aviso.png)
+![camera permission alert before fix](https://github.com/AnaCarolinaChaves/AR.js/blob/master/images/cameraBefore.png)
+
+<p>
+
+### Behavior After Fix
+
+![location alert after fix](https://github.com/AnaCarolinaChaves/AR.js/blob/master/images/currentLocation.PNG)
+![camera permission after fix](https://github.com/AnaCarolinaChaves/AR.js/blob/master/images/cameraAfter.PNG)
 
 
 ## Source code files
@@ -24,7 +34,7 @@ When they are build three files are created/updated:
 ## Fix Design
 
 As asking the user to tap the screen after a permission prompt is emitted is not ideal, we decided to change the code to not only remove that alert, but also to create a permission window that ask the user to grant the geolocation permission.
-After a bit of research on this topic, we choose to ask the user to grant the geolocation permission instead of asking to tap the screen to activate it. This way he not only has the option to deny it, but he also knows that he’s granting that permission, since before it was ambiguous.
+After a bit of research on this topic, we choose to ask the user to grant the geolocation permission to the website instead of asking to tap the screen to activate it. This way he not only has the option to deny it, but he also knows that he’s granting that permission, since before it was ambiguous.
 After this fix, the program behaviour is asking to grant the permission right away, instead of waiting for a touch on the screen after the camera permission prompt.
 
 UML DIAGRAM
@@ -33,9 +43,12 @@ UML DIAGRAM
 ## Fix Source Code
 
 <p>
-IMAGENS DE ANTES E DEPOIS DO CODIGO
 
-COMO PATCH FILE
+In the following image it's possible to see the original code:
+![Code Before Fix](https://github.com/AnaCarolinaChaves/AR.js/blob/master/images/codeBeforepng.png)
+
+To fix the issue it was necessary to remove the handler function and remove the event listener that waits to the tap on the alert. It's possible to see the changes on the following image:
+![Code after fix](https://github.com/AnaCarolinaChaves/AR.js/blob/master/images/codeAfter.png)
 
 
 
