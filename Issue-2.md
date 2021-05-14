@@ -47,7 +47,7 @@ UML DIAGRAM
 In the following image it's possible to see the original code:
 ![Code Before Fix](https://github.com/AnaCarolinaChaves/AR.js/blob/master/images/codeBeforepng.png)
 
-To fix the issue it was necessary to remove the handler function and remove the event listener that waits to the tap on the alert. It's possible to see the changes on the following image:
+To fix the issue it was necessary to remove the handler function and remove the event listener that awaits the tap on the alert. It's possible to see the changes on the following image:
 ![Code after fix](https://github.com/AnaCarolinaChaves/AR.js/blob/master/images/codeAfter.png)
 
 
