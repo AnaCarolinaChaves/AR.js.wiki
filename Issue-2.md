@@ -37,7 +37,7 @@ As asking the user to tap the screen after a permission prompt is emitted is not
 After a bit of research on this topic, we choose to ask the user to grant the geolocation permission to the website instead of asking to tap the screen to activate it. This way he not only has the option to deny it, but he also knows that he’s granting that permission, since before it was ambiguous.
 After this fix, the program behaviour is asking to grant the permission right away, instead of waiting for a touch on the screen after the camera permission prompt.
 
-UML DIAGRAM
+![Diagram](https://github.com/AnaCarolinaChaves/AR.js/blob/master/images/UML.PNG)
 
 
 ## Fix Source Code
